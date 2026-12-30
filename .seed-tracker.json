@@ -220,7 +220,7 @@
         "java"
       ],
       "folderPath": "Problems/Level-1/General/Q0.321-valid-anagram",
-      "lastSolvedAt": "2026-12-30T15:16:20.839Z"
+      "lastSolvedAt": "2026-12-30T15:40:04.397Z"
     },
     "Q0.323": {
       "questionId": "Q0.323",
@@ -237,5 +237,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-30T15:39:58.603Z"
+  "lastSynced": "2026-12-30T15:40:04.397Z"
 }
