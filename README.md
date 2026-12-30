@@ -14,8 +14,8 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
-| 2026-12-30 | [Q0.321 - Valid Anagram](./Problems/Level-1/General/Q0.321-valid-anagram) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.321-valid-anagram) |
 | 2026-12-30 | [Q0.323 - Top K Frequent Elements](./Problems/Level-1/General/Q0.323-top-k-frequent-elements) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.323-top-k-frequent-elements) |
+| 2026-12-30 | [Q0.321 - Valid Anagram](./Problems/Level-1/General/Q0.321-valid-anagram) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.321-valid-anagram) |
 | 2026-12-30 | [Q0.233 - Count Elements Greater Than All Prior Elements](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) |
 | 2026-12-30 | [Q0.174 - Find Maximum Digit in a Number](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) |
 | 2026-12-28 | [Q0.278 - Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) |
